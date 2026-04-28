@@ -1,0 +1,84 @@
+:root {
+  color-scheme: dark;
+  --bg: #090f1e;
+  --panel: #10192d;
+  --ink: #e7ecff;
+  --accent: #59f1ff;
+  --danger: #ff6b8a;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: radial-gradient(circle at top, #1d315f 0%, var(--bg) 50%);
+  color: var(--ink);
+}
+
+.game-shell {
+  width: min(95vw, 540px);
+  text-align: center;
+  background: color-mix(in oklab, var(--panel), black 8%);
+  border: 1px solid #30416d;
+  border-radius: 20px;
+  padding: 18px;
+  box-shadow: 0 16px 40px rgb(0 0 0 / 0.35);
+}
+
+h1 {
+  margin: 6px 0 4px;
+}
+
+.subtitle {
+  margin: 0 0 14px;
+  opacity: 0.9;
+}
+
+.hud {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 14px;
+  padding: 10px 12px;
+  border: 1px solid #2f4069;
+  border-radius: 12px;
+  background: #0f1a31;
+}
+
+button {
+  border: 0;
+  padding: 8px 14px;
+  border-radius: 10px;
+  color: #041124;
+  font-weight: 700;
+  cursor: pointer;
+  background: linear-gradient(135deg, #59f1ff, #8fffbe);
+}
+
+button:hover {
+  filter: brightness(1.07);
+}
+
+canvas {
+  width: 100%;
+  height: auto;
+  border-radius: 16px;
+  border: 1px solid #2f426d;
+  background: linear-gradient(#02050c, #07122a 40%, #0c1834);
+}
+
+#message {
+  min-height: 1.5em;
+  margin: 12px 0 6px;
+}
+
+strong {
+  color: var(--accent);
+}
