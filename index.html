@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Space Dodger</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <h1>🚀 Space Dodger</h1>
+      <p class="subtitle">Move with arrow keys or A/D. Dodge the asteroids.</p>
+
+      <section class="hud">
+        <div><span>Score:</span> <strong id="score">0</strong></div>
+        <div><span>Best:</span> <strong id="best-score">0</strong></div>
+        <button id="start-btn" type="button">Start Game</button>
+      </section>
+
+      <canvas id="game-canvas" width="480" height="640" aria-label="Space dodger game"></canvas>
+      <p id="message">Press <strong>Start Game</strong> to begin.</p>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
